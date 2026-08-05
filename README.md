@@ -895,7 +895,7 @@ Any financial decision should be based on independent research, verified informa
 
 ---
 
-# 👨‍💻 Project Output (immage)
+# 👨‍💻 Project OutPut
 <img width="532" height="703" alt="Screenshot 2026-08-05 at 3 08 35 PM" src="https://github.com/user-attachments/assets/8a6f87dc-7ef4-4169-abe9-f746a0c994bf" />
 <img width="1440" height="893" alt="Screenshot 2026-08-05 at 3 07 47 PM" src="https://github.com/user-attachments/assets/dcc66a85-d59c-41df-9db2-8800837ac5e6" />
 
