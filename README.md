@@ -1,3 +1,5 @@
+![Uploading Screenshot 2026-08-05 at 3.07.47 PM.png…]()
+<img width="532" height="703" alt="Screenshot 2026-08-05 at 3 08 35 PM" src="https://github.com/user-attachments/assets/8a6f87dc-7ef4-4169-abe9-f746a0c994bf" />
 # MarketMind-News Intelligence System
 
 An automated **financial news intelligence and market-monitoring system** designed to collect financial news from multiple sources, process and enrich each article using NLP/AI techniques, identify relevant listed companies, store structured intelligence in SQLite, and distribute clean, formatted alerts through Telegram.
