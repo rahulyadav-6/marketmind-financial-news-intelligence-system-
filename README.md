@@ -897,7 +897,7 @@ Any financial decision should be based on independent research, verified informa
 
 # 👨‍💻 Project
 
-**TXD Financial News Intelligence System**
+**MarketMind - News Intelligence System**
 
 Built as a modular foundation for automated financial-news processing, market intelligence, and AI-assisted quantitative research.
 
